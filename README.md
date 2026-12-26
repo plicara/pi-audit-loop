@@ -1,5 +1,7 @@
 # pi-audit-loop
 
+> **Status (2026-12-26): frozen.** Bug fixes only; no new features are planned.
+
 A one-pass audit workflow for [pi](https://github.com/earendil-works/pi). Review a focused change, route one actionable finding to a behavior fix or a behavior-preserving simplification, verify, and inspect the resulting diff. Each run ends with an explicit outcome; another finding starts another run.
 
 ## Install
